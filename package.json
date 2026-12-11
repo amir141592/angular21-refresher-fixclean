@@ -7,6 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "lint": "ng lint",
+    "typecheck": "tsc --noEmit",
     "serve:ssr:angular21-refresher-fixclean": "node dist/angular21-refresher-fixclean/server/server.mjs"
   },
   "private": true,
